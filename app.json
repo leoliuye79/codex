@@ -3,6 +3,9 @@
     "name": "LingoChat",
     "slug": "lingochat",
     "version": "1.0.0",
+    "experiments": {
+      "baseUrl": "/codex"
+    },
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
